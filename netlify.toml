@@ -17,7 +17,14 @@
 
 [[redirects]]
   from = "/category/discovery"
-  to = "/category/reinterpret"
+  to = "/category/object"
+  status = 301
+  force = true
+
+# 재해석·사물 카테고리를 물건으로 합친 데 따른 리다이렉트
+[[redirects]]
+  from = "/category/reinterpret"
+  to = "/category/object"
   status = 301
   force = true
 

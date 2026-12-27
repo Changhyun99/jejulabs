@@ -9,7 +9,7 @@ const blog = defineCollection({
     slug: z.string().optional(),
     description: z.string(),
     date: z.date(),
-    category: z.enum(['people', 'reinterpret', 'object', 'culture', 'notice']),
+    category: z.enum(['people', 'object', 'culture', 'notice']),
     thumbnail: z.string().optional(),
     author: z.string().default('JEJULABS'),
     draft: z.boolean().default(false),

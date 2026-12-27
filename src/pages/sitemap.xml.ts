@@ -14,7 +14,6 @@ export const GET: APIRoute = async () => {
     { url: '/about', changefreq: 'monthly', priority: '0.8' },
     { url: '/contact', changefreq: 'monthly', priority: '0.7' },
     { url: '/category/people', changefreq: 'weekly', priority: '0.8' },
-    { url: '/category/reinterpret', changefreq: 'weekly', priority: '0.8' },
     { url: '/category/object', changefreq: 'weekly', priority: '0.8' },
     { url: '/category/culture', changefreq: 'weekly', priority: '0.8' },
     { url: '/category/notice', changefreq: 'weekly', priority: '0.7' },
