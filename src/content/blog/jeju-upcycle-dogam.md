@@ -3,7 +3,7 @@ title: 제주에서 버려지는 것들에게, 도감을 만들어줬다
 slug: jeju-upcycle-dogam
 description: 제주에서 버려지는 것들에게 쓰임을 찾아주는 일. 제주랩스가 새활용 도감을 만든 이유
 date: 2026-09-16
-category: reinterpret
+category: "object"
 thumbnail: /images/blog/pexels-cottonbro-8567006.jpg
 author: JEJULABS
 draft: false
